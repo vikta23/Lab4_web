@@ -1,0 +1,117 @@
+.hero {
+    position: relative;
+    height: auto;
+    overflow: hidden;
+
+    background-image: url("../img/fon.png");
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: contain;
+
+    z-index: 0;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px; }
+
+
+.hero-text h1 {
+    font-size: 62px;
+    margin: 10px 100px 10px -100px;
+    font-weight: 700;
+}
+.hero-text p {
+
+    color: #868695;
+    margin: 20px 100px 20px -100px;
+}
+
+.hero-text .label {
+    color: #3A86FF;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 400;
+    background-color: #172656;
+
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 250px 100px -100px -100px;
+}
+
+.hero-form {
+    margin: 0 100px 250px -100px;
+}
+.input-group {
+    background: #0E0E2C;
+    border-radius: 10px;
+
+    padding: 10px;
+    width: 50%;
+    display: inline-block;
+    border: 0.5px solid #868695;
+}
+
+.input-group input {
+    border: none;
+    background: none;
+    padding: 8px;
+    outline: none;
+}
+.input-group button {
+    background: #ffc107;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.icon {
+    width: 16px;
+    vertical-align: middle;
+    text-align: left;
+    padding-left: 20px;
+
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 750px;
+    margin: -300px -200px 100px 600px;
+    left: 0;
+    z-index: -1;
+    position: absolute;
+}
+
+.plan-image {
+   /* position: absolute;*/
+    top: 670px !important;   /* підлаштуй */
+    left: 560px !important;  /* підлаштуй */
+    width: 220px !important; /* розмір нового зображення */
+    z-index: 2 !important;   /* щоб бути ПОВЕРХ */
+}
+.marg-image{
+    top: 880px !important;   /* підлаштуй */
+    left: -90px !important;  /* підлаштуй */
+    width: 450px !important; /* розмір нового зображення */
+    z-index: 3 !important;
+}
+.hero-tags {
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    gap: 40px;
+
+}
+
+.tag-item {
+    margin: -230px 100px 10px -100px;
+    gap: 35px;
+}
+
+.tag-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 15px;
+}

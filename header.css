@@ -1,0 +1,45 @@
+.header {
+    padding: 40px 0; }
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 55px; }
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500; }
+
+.header-buttons a {
+    margin-left: 20px; }
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+
+}
+
+.btn-dark {
+    background: #0b0f2e;
+    border: 1px solid #f7b500;
+    color: #f7b500;
+}
+
+.btn-yellow {
+    background: #f7b500;
+    color: #0b0f2e; }
